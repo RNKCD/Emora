@@ -72,7 +72,7 @@ A major focus of Emora is the experimentation and evaluation behind its emotion 
 
 ### 1. Dataset Preparation
 
-Emora uses **GoEmotions**, a dataset of Reddit comments annotated with 27 emotion categories and a neutral category.
+Emora uses **GoEmotions**, a dataset of 27 emotion categories and a neutral category.
 
 The preprocessing workflow includes:
 
